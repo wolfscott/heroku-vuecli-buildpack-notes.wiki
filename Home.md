@@ -36,13 +36,13 @@ Let’s start with the build pack.  Log into Heroku and navigate to your Dyno co
 * Add the “**heroku-community/nginx**"  (after adding this line, Heroku expands it to look like this: "https://buildpack-registry.s3.amazonaws.com/buildpacks/heroku-community/nginx.tgz“) I put it on its own line for easy copy.
   * **heroku-community/nginx**
  
-If you are unsure how to do this, [x] the old one, and select Add Buildpack button, and paste in the new item above.
+If you are unsure how to do this, [x] the old one, select Add Buildpack button, and paste in the new item above.
 
 If you are setting this up as a new publishing method, just make sure your final result looks like this: 
 
 This can be found on the **SETTINGS** Tab, mid-page.
 
-![](docs/Aspose.Words.bf36cf5d-c41a-47ee-9fba-9fd0907918a0.001.png)
+![](https://github.com/wolfscott/heroku-vuecli-buildpack-notes/blob/main/docs/Aspose.Words.bf36cf5d-c41a-47ee-9fba-9fd0907918a0.001.png)
 
 ### Step 2
 
@@ -57,9 +57,9 @@ I was thrown by the extension of .erb, but turns out that yep, that extension -I
 
 The pathnames are based on the root of your app and in fact for my VueJS cli app, the images show the actual pathnames. You see the package.json and dist folders so that should clarify the “where”. 
 
-![](docs/Aspose.Words.bf36cf5d-c41a-47ee-9fba-9fd0907918a0.002.png)
+![](https://github.com/wolfscott/heroku-vuecli-buildpack-notes/blob/main/docs/Aspose.Words.bf36cf5d-c41a-47ee-9fba-9fd0907918a0.002.png)
 
-![](docs/Aspose.Words.bf36cf5d-c41a-47ee-9fba-9fd0907918a0.003.png)
+![](https://github.com/wolfscott/heroku-vuecli-buildpack-notes/blob/main/docs/Aspose.Words.bf36cf5d-c41a-47ee-9fba-9fd0907918a0.003.png)
 
 **nginx.conf.erb** contents (this handles the nginx-related config AND the url rewrite required when refreshing a VueJS SPA application to send all relative paths back to index.html)   I’ve included the config text here and you should be able to quickly find the different parts of interest. (or refer to the repo at the top of this document)
 
